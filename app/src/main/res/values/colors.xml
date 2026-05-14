@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Festival Theme Colors -->
+    <color name="festival_red">#C62828</color>
+    <color name="festival_red_light">#EF5350</color>
+    <color name="festival_red_dark">#8E0000</color>
+    <color name="festival_yellow">#F9A825</color>
+    <color name="festival_yellow_light">#FFD54F</color>
+    <color name="festival_yellow_dark">#F57F17</color>
+    <color name="festival_white">#FFFDE7</color>
+    <color name="festival_black">#1A1A1A</color>
+    <color name="festival_green">#2E7D32</color>
+    <color name="festival_orange">#E65100</color>
+</resources>

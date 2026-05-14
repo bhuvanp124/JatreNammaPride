@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552065096193",
+    "project_id": "jatrenammapride-79506",
+    "storage_bucket": "jatrenammapride-79506.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552065096193:android:4ee68c8cd24f776618fe00",
+        "android_client_info": {
+          "package_name": "com.example.jatrenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoiDBGaK0WSRiozSPwVFqQSv8w-rbEmdQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
